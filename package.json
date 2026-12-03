@@ -55,13 +55,13 @@
     "concurrently": "10.0.7"
   },
   "devDependencies": {
-    "@cyclonedx/cdxgen": "12.9.2",
+    "@cyclonedx/cdxgen": "12.9.3",
     "@playwright/test": "1.65.1",
-    "@types/node": "26.6.6",
-    "cspell": "10.5.2",
+    "@types/node": "26.6.11",
+    "cspell": "10.6.0",
     "prettier": "3.10.1",
-    "sharp": "0.35.5",
+    "sharp": "0.35.6",
     "typescript": "7.0.2",
-    "vitest": "5.1.1"
+    "vitest": "5.1.2"
   }
 }
