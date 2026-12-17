@@ -52,7 +52,7 @@
     "version:check": "node scripts/validate-version-sync.mjs"
   },
   "dependencies": {
-    "concurrently": "10.0.7"
+    "concurrently": "10.1.0"
   },
   "devDependencies": {
     "@cyclonedx/cdxgen": "12.9.2",
