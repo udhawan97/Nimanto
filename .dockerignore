@@ -2,6 +2,9 @@
 !package.json
 !pnpm-lock.yaml
 !pnpm-workspace.yaml
+!patches/
+!patches/cdxgen.patch
+!patches/domutils.patch
 !tsconfig.base.json
 !tokens.css
 !apps/

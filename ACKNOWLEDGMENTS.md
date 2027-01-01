@@ -17,3 +17,10 @@ The exact machine-readable dependency inventories for v0.10.1 are published as:
 - [`docs/releases/nimanto-v0.10.1-SHA256SUMS.txt`](docs/releases/nimanto-v0.10.1-SHA256SUMS.txt) — release-asset SHA-256 checksums.
 
 See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) for license boundaries and [`docs/planning/sources-and-licenses.md`](docs/planning/sources-and-licenses.md) for the reviewed source and data-rights ledger.
+
+## Unreleased source inventory
+
+The [CycloneDX](docs/releases/nimanto-v0.10.2-dev.0.cdx.json) and
+[SPDX](docs/releases/nimanto-v0.10.2-dev.0.spdx.json) inventories and
+[checksums](docs/releases/nimanto-v0.10.2-dev.0-SHA256SUMS.txt) describe the
+0.10.2-dev.0 development build. The published v0.10.1 files are unchanged.

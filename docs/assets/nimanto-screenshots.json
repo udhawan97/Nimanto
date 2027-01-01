@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "sourceDigest": "cb9df4b3cc4ab43689d3be56a1788c0fa46069270b5dfe7294fdcb41434afc0b",
+  "sourceDigest": "6f5a0ac23f0a16e5daaf46dddf7fae0a5dfe09d4ea3c015858a8ca4ef66e9373",
   "assets": {
-    "apps/web/public/assets/nimanto-workbench.png": "af3f1048ee3f1a4501aa4a287c97dd1a5cf7c8ebe84c3af57ae10b505edb0010",
-    "docs/assets/nimanto-landing.png": "c0df96e0847628434020a8458feca7aa2203f421832789fb47c4cbcf20afefab",
-    "docs/assets/nimanto-workbench.png": "af3f1048ee3f1a4501aa4a287c97dd1a5cf7c8ebe84c3af57ae10b505edb0010"
+    "apps/web/public/assets/nimanto-workbench.png": "b5c5b76068d5d9c8a09a1ef5d6d78914654c0e611db23b145133abe806424de1",
+    "docs/assets/nimanto-landing.png": "c8dce3dc26a8396d91459b90ad0657349648a16903907e3f7fa161e8bbc17da5",
+    "docs/assets/nimanto-workbench.png": "b5c5b76068d5d9c8a09a1ef5d6d78914654c0e611db23b145133abe806424de1"
   }
 }

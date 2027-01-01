@@ -28,3 +28,10 @@ The Apache-2.0 license covers Nimanto's original source only; it does not replac
 The bundled Packet fonts retain their separate copyright and OFL texts. Their
 source checksums, static-font derivation, coverage policy, and reproduction steps
 are recorded in [the Packet font notes](packages/documents/fonts/README.md).
+
+## Unreleased source inventory
+
+The [CycloneDX](docs/releases/nimanto-v0.10.2-dev.0.cdx.json) and
+[SPDX](docs/releases/nimanto-v0.10.2-dev.0.spdx.json) inventories and
+[checksums](docs/releases/nimanto-v0.10.2-dev.0-SHA256SUMS.txt) describe the
+0.10.2-dev.0 development build. The published v0.10.1 files are unchanged.

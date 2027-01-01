@@ -1,0 +1,7 @@
+diff --git a/lib/managers/docker.js b/lib/managers/docker.js
+--- a/lib/managers/docker.js
++++ b/lib/managers/docker.js
+@@ -14,1 +14,2 @@
+-import { x } from "tar";
++import { x as extract } from "tar";
++const x = (options) => (input) => extract({ ...options, input });

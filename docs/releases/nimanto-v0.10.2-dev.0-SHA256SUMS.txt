@@ -1,0 +1,2 @@
+6ac84df8fd9f10bb3fca62cbce0fae8aa6eb7210c61b843ee1e891f153e48f4e  nimanto-v0.10.2-dev.0.cdx.json
+98d165ff9a1941b757dc7f513c771d452f170343d24d33c5d3dfe37d8c95a5ab  nimanto-v0.10.2-dev.0.spdx.json
