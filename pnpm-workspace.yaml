@@ -14,11 +14,18 @@ overrides:
   "fast-uri@>=4.0.0 <4.2.3": 4.2.3
   # These consumers use public file-list APIs and matching
   # helpers. Keep the security upgrade scoped to the reviewed parent packages.
-  "@fastify/static>glob": 14.0.2
-  "@cyclonedx/cdxgen>glob": 14.0.2
-  "@npmcli/package-json>glob": 14.0.2
-  "@npmcli/map-workspaces>glob": 14.0.2
-  "@npmcli/map-workspaces>minimatch": 11.0.1
+  "@fastify/static>glob": 15.0.20
+  "@cyclonedx/cdxgen>glob": 15.0.20
+  "@npmcli/package-json>glob": 15.0.20
+  "@npmcli/map-workspaces>glob": 15.0.20
+  "@npmcli/map-workspaces>minimatch": 11.0.31
+  "@cyclonedx/cdxgen>tar": 8.2.3
+  "semver@>=7.0.0 <7.8.6": 7.8.6
+  "domutils@>=3.0.0 <4.1.2": 4.1.2
+  "parse5@>=7.0.0 <8.1.1": 8.1.1
+  "css-what@>=6.0.0 <8.1.0": 8.1.0
+  "happy-dom>ws": 8.23.4
+  "vitest>vite": 8.3.7
   "shell-quote@>=1.8.4 <1.11.0": 1.11.0
   "compression@<1.8.2": 1.8.2
 
@@ -33,3 +40,8 @@ onlyBuiltDependencies:
   - "@next/swc-linux-x64-gnu"
   - esbuild
   - sharp
+
+# Remove once the inventory tool supports tar 8 and its selectors use domhandler directly.
+patchedDependencies:
+  domutils@4.1.2: patches/domutils.patch
+  "@cyclonedx/cdxgen@12.9.2": patches/cdxgen.patch

@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
-import { mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
+import { mkdir, mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
@@ -41,11 +41,44 @@ test("the published release provenance bytes remain identical to their tags", as
       "nimanto-v0.10.0-SHA256SUMS.txt",
       "e88fab10dce763c1751ad9bdaf7e576e42ae6548f281e7b7bdae76026798f23f",
     ],
+    [
+      "nimanto-v0.10.1-SHA256SUMS.txt",
+      "0f07a6e2f16d910174b02bbbdb62f1fd56c3bfa0b6233e3da1cbba057c0e1b41",
+    ],
+    [
+      "nimanto-v0.10.1.cdx.json",
+      "c52ce1cb4904d9e7242157467683922c917114ce98d83f7632d99312b08b5cce",
+    ],
+    [
+      "nimanto-v0.10.1.spdx.json",
+      "ae681cb0ca2124770dca4bb2320c46725c9adb87c9cae5962ba6dc7ec379de55",
+    ],
   ]);
   for (const [name, digest] of expected) {
     const bytes = await readFile(path.join(repository, "docs/releases", name));
     assert.equal(createHash("sha256").update(bytes).digest("hex"), digest, name);
   }
+});
+
+test("the inventory generator can select license headings", () => {
+  const inventoryRequire = createRequire(import.meta.resolve("@cyclonedx/cdxgen"));
+  const { load } = inventoryRequire("cheerio");
+  const $ = load('<section id="LICENSE"><h2>MIT</h2></section>');
+  assert.equal($("#LICENSE > h2").text(), "MIT");
+});
+
+test("the inventory generator extracts manifests and filters media", async () => {
+  const { create } = createRequire(import.meta.resolve("@cyclonedx/cdxgen"))("tar");
+  const { extractTar } = await import("@cyclonedx/cdxgen/managers/docker");
+  const file = path.join(fixture, "sample.tar");
+  const output = path.join(fixture, "extracted");
+  await mkdir(output);
+  await writeFile(path.join(fixture, "package.json"), "{}");
+  await writeFile(path.join(fixture, "cover.jpg"), "synthetic");
+  await create({ cwd: fixture, file }, ["package.json", "cover.jpg"]);
+  assert.equal(await extractTar(file, output, {}), true);
+  assert.equal(await readFile(path.join(output, "package.json"), "utf8"), "{}");
+  await assert.rejects(readFile(path.join(output, "cover.jpg")), { code: "ENOENT" });
 });
 
 test("fresh SBOM commands build before collecting occurrence evidence", async () => {
