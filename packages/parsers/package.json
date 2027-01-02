@@ -17,7 +17,7 @@
   },
   "dependencies": {
     "@nimanto/domain": "workspace:*",
-    "fflate": "0.8.3",
+    "fflate": "0.8.4",
     "pdfjs-dist": "6.5.438",
     "saxes": "6.0.0"
   },
