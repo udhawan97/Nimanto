@@ -12,21 +12,21 @@
   },
   "dependencies": {
     "@nimanto/domain": "workspace:*",
-    "@fontsource-variable/archivo": "^5.3.0",
-    "@fontsource/ibm-plex-mono": "^5.3.0",
-    "@fontsource/instrument-serif": "^5.3.0",
-    "lucide-react": "^1.75.0",
-    "next": "^16.4.6",
+    "@fontsource-variable/archivo": "^6.0.1",
+    "@fontsource/ibm-plex-mono": "^6.0.1",
+    "@fontsource/instrument-serif": "^6.0.0",
+    "lucide-react": "^1.97.0",
+    "next": "^16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "serve": "^14.2.8",
-    "three": "^0.187.0"
+    "three": "^0.188.0"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "@types/three": "^0.187.0",
+    "@types/three": "^0.188.0",
     "happy-dom": "21.0.4",
     "typescript": "^7.1.2",
     "vitest": "^5.1.2"
