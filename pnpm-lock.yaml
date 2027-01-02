@@ -27,7 +27,7 @@ overrides:
   compression@<1.8.2: 1.8.2
 
 patchedDependencies:
-  '@cyclonedx/cdxgen@12.9.2': 07677c358fdc262c8c0b2b48d96826b56f6bdfa598aee081c0757d456b1ccb68
+  '@cyclonedx/cdxgen@~12.9.3': 07677c358fdc262c8c0b2b48d96826b56f6bdfa598aee081c0757d456b1ccb68
   domutils@4.1.2: 5f42371243aa0daf74e32f275f4e3810ce8ae18bb1e032e41887f8ca86d5a194
 
 importers:
@@ -39,8 +39,8 @@ importers:
         version: 10.0.7
     devDependencies:
       '@cyclonedx/cdxgen':
-        specifier: 12.9.2
-        version: 12.9.2(patch_hash=07677c358fdc262c8c0b2b48d96826b56f6bdfa598aee081c0757d456b1ccb68)(supports-color@10.2.2)
+        specifier: 12.9.3
+        version: 12.9.3(patch_hash=07677c358fdc262c8c0b2b48d96826b56f6bdfa598aee081c0757d456b1ccb68)(supports-color@10.2.2)
       '@playwright/test':
         specifier: 1.66.1
         version: 1.66.1
@@ -695,8 +695,8 @@ packages:
     resolution: {integrity: sha512-TkeLcaSUnmphauoeGNi1LfsMq+cq4OEfDWiQ2fRfq7PBMYKLks01qiTsl/cgi9M3nAuGc018Lu8b8OXrOEwsAA==}
     engines: {node: '>=22.18.0'}
 
-  '@cyclonedx/cdxgen@12.9.2':
-    resolution: {integrity: sha512-EWpr4kyQHkh1S71cZvViO0vDo9h5unKilopK5gWIlTYpSmem1Ez+zC8QNzSVlteiES9o8QHcsb+Q4Bu4njA5pA==}
+  '@cyclonedx/cdxgen@12.9.3':
+    resolution: {integrity: sha512-kKJ0EnP4kdGjRXfX105jmkTYVidwdIomUPyNtKkLpyqfDruU56/iKzG+Mn203jwjkrCrg0KsVEgvdzrQouSNwg==}
     engines: {node: ^20 || ^22 || ^24 || ^25 || ^26, pnpm: '>=10'}
     hasBin: true
 
@@ -3611,7 +3611,7 @@ snapshots:
 
   '@cspell/url@10.7.0': {}
 
-  '@cyclonedx/cdxgen@12.9.2(patch_hash=07677c358fdc262c8c0b2b48d96826b56f6bdfa598aee081c0757d456b1ccb68)(supports-color@10.2.2)':
+  '@cyclonedx/cdxgen@12.9.3(patch_hash=07677c358fdc262c8c0b2b48d96826b56f6bdfa598aee081c0757d456b1ccb68)(supports-color@10.2.2)':
     dependencies:
       '@babel/parser': 7.29.9
       '@babel/traverse': 7.29.8(supports-color@10.2.2)
