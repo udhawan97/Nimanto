@@ -44,4 +44,4 @@ onlyBuiltDependencies:
 # Remove once the inventory tool supports tar 8 and its selectors use domhandler directly.
 patchedDependencies:
   domutils@4.1.2: patches/domutils.patch
-  "@cyclonedx/cdxgen@12.9.2": patches/cdxgen.patch
+  "@cyclonedx/cdxgen@~12.9.3": patches/cdxgen.patch
